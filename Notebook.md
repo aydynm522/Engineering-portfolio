@@ -81,3 +81,13 @@ Option 2 The Basement	It is closer to the classroom. It is dirty, crowded, and t
 
 
  Notebook 11/5
+
+
+ # descision of area  11/12
+
+ The data was collected by asking everyone to rate six categories: space, ventilation, bathroom usability, distance, safety, and power. The workshop received a total of 42 points, while the basement received 36 points.
+
+After comparing both locations, we decided to choose the basement. Even though the workshop had a higher total score, we felt the basement was a better choice because it had more space and better bathroom usability. We also believed that space, ventilation, and bathroom usability were the most important categories. These factors mattered more to us than the other categories when making our final decision.
+
+Our decision was based on everyone's opinions and the scores we collected. 
+
